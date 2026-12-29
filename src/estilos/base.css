@@ -143,7 +143,7 @@ header { flex-direction:row-reverse; }
 
 /* Partenón en computadora: un poco más grande y centrado en el alto */
 @media (min-width:800px) and (min-height:600px) {
-  main > section.partenon { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:52px; }
+  main > section.partenon { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:clamp(52px, calc(100dvh - 610px), 92px); }
   .partenon h1 { font-size:44px; }
   .partenon .rueda { zoom:1.12; }
 }
@@ -156,7 +156,7 @@ header { flex-direction:row-reverse; }
 
 /* Acrópolis en computadora: más grande, centrada en el alto y botones redondos y anchos */
 @media (min-width:800px) and (min-height:600px) {
-  main > section.acropolis { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:52px; }
+  main > section.acropolis { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:clamp(52px, calc(100dvh - 610px), 92px); }
   .acropolis h1 { font-size:46px; }
   .acropolis .mundo { zoom:1.28; }
   .acropolis .fila .boton { border-radius:40px; padding:4px 32px; font-size:20px; line-height:22px; }

@@ -182,14 +182,6 @@ header { flex-direction:row-reverse; }
 }
 
 /* Entrada: el lema como subtítulo */
-.entrada p { font:600 clamp(22px,3.7vh,30px)/1.2 'Cormorant Garamond',Georgia,serif; top:-8px; }
-.entrada .nombre { top:0; }
-.entrada .boton,.entrada label { top:-7px; }
-
-/* Entrada en computadora: 5 px más (el texto "Cambiar imagen" no cambia) */
-@media (min-width:800px) and (min-height:600px) {
-  .entrada .arte { width:calc(min(82vw,44vh) + 3px); }
-  .entrada .nombre { width:calc(min(100%,640px,62vh) + 3px); }
-  .entrada p { font-size:calc(clamp(22px,3.7vh,30px) + 3px); }
-  .entrada .boton { padding:13px 58px; }
-}
+.entrada p { font:600 clamp(22px,3.7vh,30px)/1.2 'Cormorant Garamond',Georgia,serif; top:-6px; }
+.entrada .nombre { top:2px; }
+.entrada .boton,.entrada label { top:-2px; }

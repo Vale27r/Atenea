@@ -143,7 +143,7 @@ header { flex-direction:row-reverse; }
 
 /* Partenón en computadora: un poco más grande y centrado en el alto */
 @media (min-width:800px) and (min-height:600px) {
-  main > section.partenon { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:clamp(52px, calc(100dvh - 610px), 92px); }
+  main > section.partenon { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:clamp(52px, calc(100dvh - 594px), 132px); }
   .partenon h1 { font-size:44px; }
   .partenon .rueda { zoom:1.12; }
 }
@@ -156,7 +156,7 @@ header { flex-direction:row-reverse; }
 
 /* Acrópolis en computadora: más grande, centrada en el alto y botones redondos y anchos */
 @media (min-width:800px) and (min-height:600px) {
-  main > section.acropolis { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:clamp(52px, calc(100dvh - 610px), 92px); }
+  main > section.acropolis { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:clamp(52px, calc(100dvh - 594px), 132px); }
   .acropolis h1 { font-size:46px; }
   .acropolis .mundo { zoom:1.28; }
   .acropolis .fila .boton { border-radius:40px; padding:4px 32px; font-size:20px; line-height:22px; }
@@ -173,4 +173,23 @@ header { flex-direction:row-reverse; }
   .inicio .puertas .boton { font-size:15px; padding:8px; }
   .inicio small { font-size:13px; }
   .inicio .cambiar { font-size:13.5px; }
+}
+
+/* Acrópolis en móvil: flechas con el mismo estilo que en computadora, algo más altas para el dedo */
+@media (max-width:799px), (max-height:599px) {
+  .acropolis .fila { gap:15px; }
+  .acropolis .fila .boton { border-radius:40px; padding:0 clamp(26px,8vw,34px); height:40px; font-size:22px; line-height:22px; }
+}
+
+/* Entrada: el lema como subtítulo */
+.entrada p { font:600 clamp(22px,3.7vh,30px)/1.2 'Cormorant Garamond',Georgia,serif; top:-8px; }
+.entrada .nombre { top:0; }
+.entrada .boton,.entrada label { top:-7px; }
+
+/* Entrada en computadora: 5 px más (el texto "Cambiar imagen" no cambia) */
+@media (min-width:800px) and (min-height:600px) {
+  .entrada .arte { width:calc(min(82vw,44vh) + 3px); }
+  .entrada .nombre { width:calc(min(100%,640px,62vh) + 3px); }
+  .entrada p { font-size:calc(clamp(22px,3.7vh,30px) + 3px); }
+  .entrada .boton { padding:13px 58px; }
 }

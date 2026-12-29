@@ -140,3 +140,37 @@ header { flex-direction:row-reverse; }
 
 .lateral .padre { display:flex; justify-content:space-between; align-items:center; padding:8px 12px; border:0; border-radius:10px; background:none; color:inherit; font:600 15px Inter,system-ui,sans-serif; cursor:pointer; }
 .lateral .padre[aria-expanded='true'] svg { rotate:180deg; }
+
+/* Partenón en computadora: un poco más grande y centrado en el alto */
+@media (min-width:800px) and (min-height:600px) {
+  main > section.partenon { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:52px; }
+  .partenon h1 { font-size:44px; }
+  .partenon .rueda { zoom:1.12; }
+}
+@media (min-width:800px) and (min-height:760px) { .partenon .rueda { zoom:1.3; } }
+
+/* Entrada en computadora: botón más bajo y ancho */
+@media (min-width:800px) and (min-height:600px) { .entrada .boton { padding:11.5px 56.5px; font-size:14px; } }
+/* Entrada: botón sin borde ni brillo */
+.entrada .boton:focus-visible { outline:none; }
+
+/* Acrópolis en computadora: más grande, centrada en el alto y botones redondos y anchos */
+@media (min-width:800px) and (min-height:600px) {
+  main > section.acropolis { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:52px; }
+  .acropolis h1 { font-size:46px; }
+  .acropolis .mundo { zoom:1.28; }
+  .acropolis .fila .boton { border-radius:40px; padding:4px 32px; font-size:20px; line-height:22px; }
+}
+@media (min-width:800px) and (min-height:760px) { .acropolis .mundo { zoom:1.5; } }
+@media (min-width:800px) and (min-height:600px) { .acropolis .fila { gap:15px; } }
+
+/* Inicio en computadora: un poco más grande y centrado en el alto */
+@media (min-width:800px) and (min-height:600px) {
+  main > section.inicio { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:92px; }
+  .inicio .marco { width:min(37vh + 5px,380px); }
+  .inicio h1 { font-size:calc(clamp(42px,6.3vh,58px) + 5px); }
+  .inicio .puertas { width:min(100%,370px); }
+  .inicio .puertas .boton { font-size:15px; padding:8px; }
+  .inicio small { font-size:13px; }
+  .inicio .cambiar { font-size:13.5px; }
+}

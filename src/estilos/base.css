@@ -166,7 +166,7 @@ header { flex-direction:row-reverse; }
 
 /* Inicio en computadora: un poco más grande y centrado en el alto */
 @media (min-width:800px) and (min-height:600px) {
-  main > section.inicio { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:92px; }
+  main > section.inicio { min-height:calc(100dvh - 68px); justify-content:center; padding-bottom:clamp(92px, calc(100dvh - 594px), 132px); }
   .inicio .marco { width:min(37vh + 5px,380px); }
   .inicio h1 { font-size:calc(clamp(42px,6.3vh,58px) + 5px); }
   .inicio .puertas { width:min(100%,370px); }
@@ -190,6 +190,6 @@ header { flex-direction:row-reverse; }
 @media (min-width:800px) and (min-height:600px) {
   .entrada .arte { width:calc(min(82vw,44vh) + 3px); }
   .entrada .nombre { width:calc(min(100%,640px,62vh) + 3px); }
-  .entrada p { font-size:calc(clamp(22px,3.7vh,30px) + 3px); }
+  .entrada p { font-size:calc(clamp(22px,3.7vh,30px) - 2px); }
   .entrada .boton { padding:13px 58px; }
 }
